@@ -1,0 +1,132 @@
+type: grid
+cards:
+- type: custom:mushroom-title-card
+  title: 🅿️ Public charging stations
+- type: custom:mushroom-template-card
+  entity: sensor.lutmastraat_101_availability
+  primary: Lutmastraat 101
+  secondary: '{% from ''charging_display.jinja'' import station_display %}
+
+    {{ station_display(entity) }}'
+  icon: '{{ ''mdi:bell-ring-outline'' if is_state(''input_boolean.notify_lutmastraat_101'', ''on'') else ''mdi:ev-plug-type2''
+    }}'
+  color: "{% if is_state(entity, 'Occupied') %}\n  {{ 'accent' if is_state('input_boolean.notify_lutmastraat_101',\
+    \ 'on') else 'red' }}\n{% elif is_state(entity, 'Available') %}\n  green\n{% else %}\n  grey\n{% endif %}"
+  vertical: false
+  tap_action:
+    action: more-info
+  icon_tap_action:
+    action: perform-action
+    perform_action: script.charging_station_notification_toggle
+    data:
+      station: sensor.lutmastraat_101_availability
+      notification: input_boolean.notify_lutmastraat_101
+  layout_options:
+    grid_columns: 4
+    grid_rows: 1
+- type: custom:mushroom-template-card
+  entity: sensor.henrick_de_keijserplein_5_availability
+  primary: Henrick de Keijserplein 5
+  secondary: '{% from ''charging_display.jinja'' import station_display %}
+
+    {{ station_display(entity) }}'
+  icon: '{{ ''mdi:bell-ring-outline'' if is_state(''input_boolean.notify_henrick_de_keijserplein_5'', ''on'') else
+    ''mdi:ev-plug-type2'' }}'
+  color: "{% if is_state(entity, 'Occupied') %}\n  {{ 'accent' if is_state('input_boolean.notify_henrick_de_keijserplein_5',\
+    \ 'on') else 'red' }}\n{% elif is_state(entity, 'Available') %}\n  green\n{% else %}\n  grey\n{% endif %}"
+  vertical: false
+  tap_action:
+    action: more-info
+  icon_tap_action:
+    action: perform-action
+    perform_action: script.charging_station_notification_toggle
+    data:
+      station: sensor.henrick_de_keijserplein_5_availability
+      notification: input_boolean.notify_henrick_de_keijserplein_5
+  layout_options:
+    grid_columns: 4
+    grid_rows: 1
+- type: custom:mushroom-template-card
+  entity: sensor.willem_passtoorsstraat_139_availability
+  primary: Willem Passtoorsstraat 139
+  secondary: '{% from ''charging_display.jinja'' import station_display %}
+
+    {{ station_display(entity) }}'
+  icon: '{{ ''mdi:bell-ring-outline'' if is_state(''input_boolean.notify_willem_passtoorsstraat_139'', ''on'') else
+    ''mdi:ev-plug-type2'' }}'
+  color: "{% if is_state(entity, 'Occupied') %}\n  {{ 'accent' if is_state('input_boolean.notify_willem_passtoorsstraat_139',\
+    \ 'on') else 'red' }}\n{% elif is_state(entity, 'Available') %}\n  green\n{% else %}\n  grey\n{% endif %}"
+  vertical: false
+  tap_action:
+    action: more-info
+  icon_tap_action:
+    action: perform-action
+    perform_action: script.charging_station_notification_toggle
+    data:
+      station: sensor.willem_passtoorsstraat_139_availability
+      notification: input_boolean.notify_willem_passtoorsstraat_139
+  layout_options:
+    grid_columns: 4
+    grid_rows: 1
+- type: custom:mushroom-template-card
+  entity: sensor.van_helt_stocadestraat_35_availability
+  primary: Van Helt Stocadestraat 35
+  secondary: '{% from ''charging_display.jinja'' import station_display %}
+
+    {{ station_display(entity) }}'
+  icon: '{{ ''mdi:bell-ring-outline'' if is_state(''input_boolean.notify_van_helt_stocadestraat_35'', ''on'') else
+    ''mdi:ev-plug-type2'' }}'
+  color: "{% if is_state(entity, 'Occupied') %}\n  {{ 'accent' if is_state('input_boolean.notify_van_helt_stocadestraat_35',\
+    \ 'on') else 'red' }}\n{% elif is_state(entity, 'Available') %}\n  green\n{% else %}\n  grey\n{% endif %}"
+  vertical: false
+  tap_action:
+    action: more-info
+  icon_tap_action:
+    action: perform-action
+    perform_action: script.charging_station_notification_toggle
+    data:
+      station: sensor.van_helt_stocadestraat_35_availability
+      notification: input_boolean.notify_van_helt_stocadestraat_35
+  layout_options:
+    grid_columns: 4
+    grid_rows: 1
+- type: custom:mushroom-template-card
+  entity: sensor.ferdinand_bolstraat_333_availability
+  primary: Ferdinand Bolstraat 333
+  secondary: '{% from ''charging_display.jinja'' import station_display %}
+
+    {{ station_display(entity) }}'
+  icon: '{{ ''mdi:bell-ring-outline'' if is_state(''input_boolean.notify_ferdinand_bolstraat_333'', ''on'') else
+    ''mdi:ev-plug-type2'' }}'
+  color: "{% if is_state(entity, 'Occupied') %}\n  {{ 'accent' if is_state('input_boolean.notify_ferdinand_bolstraat_333',\
+    \ 'on') else 'red' }}\n{% elif is_state(entity, 'Available') %}\n  green\n{% else %}\n  grey\n{% endif %}"
+  vertical: false
+  tap_action:
+    action: more-info
+  icon_tap_action:
+    action: perform-action
+    perform_action: script.charging_station_notification_toggle
+    data:
+      station: sensor.ferdinand_bolstraat_333_availability
+      notification: input_boolean.notify_ferdinand_bolstraat_333
+  layout_options:
+    grid_columns: 4
+    grid_rows: 1
+- type: tile
+  entity: sensor.ndw_charging_last_successful_refresh
+  name: Last refresh
+  icon: mdi:refresh
+  color: primary
+  tap_action:
+    action: perform-action
+    perform_action: button.press
+    target:
+      entity_id: button.ndw_charging_refresh
+  icon_tap_action:
+    action: perform-action
+    perform_action: button.press
+    target:
+      entity_id: button.ndw_charging_refresh
+  layout_options:
+    grid_columns: 4
+    grid_rows: 1

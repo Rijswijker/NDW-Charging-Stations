@@ -1,0 +1,91 @@
+- switch:
+  - name: Notify Lutmastraat 101
+    unique_id: ndw_example_carplay_lutmastraat_101
+    state: '{{ is_state(''input_boolean.notify_lutmastraat_101'', ''on'') }}'
+    availability: '{{ has_value(''input_boolean.notify_lutmastraat_101'') }}'
+    icon: '{% if is_state(''input_boolean.notify_lutmastraat_101'', ''on'') %}mdi:bell-ring-outline{% elif is_state(''sensor.lutmastraat_101_availability'',
+      ''Available'') %}mdi:ev-station{% elif is_state(''sensor.lutmastraat_101_availability'', ''Occupied'') %}mdi:ev-plug-type2{%
+      else %}mdi:help-circle-outline{% endif %}'
+    turn_on:
+    - condition: state
+      entity_id: sensor.lutmastraat_101_availability
+      state: Occupied
+    - action: input_boolean.turn_on
+      target:
+        entity_id: input_boolean.notify_lutmastraat_101
+    turn_off:
+    - action: input_boolean.turn_off
+      target:
+        entity_id: input_boolean.notify_lutmastraat_101
+  - name: Notify Henrick de Keijserplein 5
+    unique_id: ndw_example_carplay_henrick_de_keijserplein_5
+    state: '{{ is_state(''input_boolean.notify_henrick_de_keijserplein_5'', ''on'') }}'
+    availability: '{{ has_value(''input_boolean.notify_henrick_de_keijserplein_5'') }}'
+    icon: '{% if is_state(''input_boolean.notify_henrick_de_keijserplein_5'', ''on'') %}mdi:bell-ring-outline{%
+      elif is_state(''sensor.henrick_de_keijserplein_5_availability'', ''Available'') %}mdi:ev-station{% elif is_state(''sensor.henrick_de_keijserplein_5_availability'',
+      ''Occupied'') %}mdi:ev-plug-type2{% else %}mdi:help-circle-outline{% endif %}'
+    turn_on:
+    - condition: state
+      entity_id: sensor.henrick_de_keijserplein_5_availability
+      state: Occupied
+    - action: input_boolean.turn_on
+      target:
+        entity_id: input_boolean.notify_henrick_de_keijserplein_5
+    turn_off:
+    - action: input_boolean.turn_off
+      target:
+        entity_id: input_boolean.notify_henrick_de_keijserplein_5
+  - name: Notify Willem Passtoorsstraat 139
+    unique_id: ndw_example_carplay_willem_passtoorsstraat_139
+    state: '{{ is_state(''input_boolean.notify_willem_passtoorsstraat_139'', ''on'') }}'
+    availability: '{{ has_value(''input_boolean.notify_willem_passtoorsstraat_139'') }}'
+    icon: '{% if is_state(''input_boolean.notify_willem_passtoorsstraat_139'', ''on'') %}mdi:bell-ring-outline{%
+      elif is_state(''sensor.willem_passtoorsstraat_139_availability'', ''Available'') %}mdi:ev-station{% elif is_state(''sensor.willem_passtoorsstraat_139_availability'',
+      ''Occupied'') %}mdi:ev-plug-type2{% else %}mdi:help-circle-outline{% endif %}'
+    turn_on:
+    - condition: state
+      entity_id: sensor.willem_passtoorsstraat_139_availability
+      state: Occupied
+    - action: input_boolean.turn_on
+      target:
+        entity_id: input_boolean.notify_willem_passtoorsstraat_139
+    turn_off:
+    - action: input_boolean.turn_off
+      target:
+        entity_id: input_boolean.notify_willem_passtoorsstraat_139
+  - name: Notify Van Helt Stocadestraat 35
+    unique_id: ndw_example_carplay_van_helt_stocadestraat_35
+    state: '{{ is_state(''input_boolean.notify_van_helt_stocadestraat_35'', ''on'') }}'
+    availability: '{{ has_value(''input_boolean.notify_van_helt_stocadestraat_35'') }}'
+    icon: '{% if is_state(''input_boolean.notify_van_helt_stocadestraat_35'', ''on'') %}mdi:bell-ring-outline{%
+      elif is_state(''sensor.van_helt_stocadestraat_35_availability'', ''Available'') %}mdi:ev-station{% elif is_state(''sensor.van_helt_stocadestraat_35_availability'',
+      ''Occupied'') %}mdi:ev-plug-type2{% else %}mdi:help-circle-outline{% endif %}'
+    turn_on:
+    - condition: state
+      entity_id: sensor.van_helt_stocadestraat_35_availability
+      state: Occupied
+    - action: input_boolean.turn_on
+      target:
+        entity_id: input_boolean.notify_van_helt_stocadestraat_35
+    turn_off:
+    - action: input_boolean.turn_off
+      target:
+        entity_id: input_boolean.notify_van_helt_stocadestraat_35
+  - name: Notify Ferdinand Bolstraat 333
+    unique_id: ndw_example_carplay_ferdinand_bolstraat_333
+    state: '{{ is_state(''input_boolean.notify_ferdinand_bolstraat_333'', ''on'') }}'
+    availability: '{{ has_value(''input_boolean.notify_ferdinand_bolstraat_333'') }}'
+    icon: '{% if is_state(''input_boolean.notify_ferdinand_bolstraat_333'', ''on'') %}mdi:bell-ring-outline{% elif
+      is_state(''sensor.ferdinand_bolstraat_333_availability'', ''Available'') %}mdi:ev-station{% elif is_state(''sensor.ferdinand_bolstraat_333_availability'',
+      ''Occupied'') %}mdi:ev-plug-type2{% else %}mdi:help-circle-outline{% endif %}'
+    turn_on:
+    - condition: state
+      entity_id: sensor.ferdinand_bolstraat_333_availability
+      state: Occupied
+    - action: input_boolean.turn_on
+      target:
+        entity_id: input_boolean.notify_ferdinand_bolstraat_333
+    turn_off:
+    - action: input_boolean.turn_off
+      target:
+        entity_id: input_boolean.notify_ferdinand_bolstraat_333

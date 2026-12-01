@@ -1,0 +1,18 @@
+{% macro station_display(entity) -%}
+  {%- set status = states(entity) -%}
+  {%- if status == 'Available' -%}
+    {{- state_attr(entity, 'available') }}/{{ state_attr(entity, 'total') }} Available
+  {%- else -%}
+    {{- status -}}
+  {%- endif -%}
+  {%- set ts = as_timestamp(state_attr(entity, 'last_updated'), none) -%}
+  {%- if ts is not none and status in ['Available', 'Occupied'] -%}
+    {%- set m = ([0, as_timestamp(now()) - ts] | max / 60) | int -%}
+    {{ ' · ' }}
+    {%- if m >= 1440 -%}{{ m // 1440 }}d {{ (m % 1440) // 60 }}h {{ m % 60 }}m ago
+    {%- elif m >= 60 -%}{{ m // 60 }}h {{ m % 60 }}m ago
+    {%- elif m > 0 -%}{{ m }}m ago
+    {%- else -%}just now
+    {%- endif -%}
+  {%- endif -%}
+{%- endmacro %}

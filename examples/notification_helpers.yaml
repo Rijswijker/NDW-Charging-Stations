@@ -1,0 +1,15 @@
+notify_lutmastraat_101:
+  name: Notify when available - Lutmastraat 101
+  icon: mdi:bell-outline
+notify_henrick_de_keijserplein_5:
+  name: Notify when available - Henrick de Keijserplein 5
+  icon: mdi:bell-outline
+notify_willem_passtoorsstraat_139:
+  name: Notify when available - Willem Passtoorsstraat 139
+  icon: mdi:bell-outline
+notify_van_helt_stocadestraat_35:
+  name: Notify when available - Van Helt Stocadestraat 35
+  icon: mdi:bell-outline
+notify_ferdinand_bolstraat_333:
+  name: Notify when available - Ferdinand Bolstraat 333
+  icon: mdi:bell-outline

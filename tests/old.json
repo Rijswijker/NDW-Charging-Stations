@@ -1,0 +1,649 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-000",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.0,
+          52.0
+        ]
+      },
+      "properties": {
+        "address": "Example Street 1",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879651,
+        "availabilities": [
+          {
+            "available": 0,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-001",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.001,
+          52.001
+        ]
+      },
+      "properties": {
+        "address": "Example Street 2",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879652,
+        "availabilities": [
+          {
+            "available": 1,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-002",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.002,
+          52.002
+        ]
+      },
+      "properties": {
+        "address": "Example Street 3",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879653,
+        "availabilities": [
+          {
+            "available": 2,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-003",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.003,
+          52.003
+        ]
+      },
+      "properties": {
+        "address": "Example Street 4",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879654,
+        "availabilities": [
+          {
+            "available": 0,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-004",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.004,
+          52.004
+        ]
+      },
+      "properties": {
+        "address": "Example Street 5",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879655,
+        "availabilities": [
+          {
+            "available": 1,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-005",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.005,
+          52.005
+        ]
+      },
+      "properties": {
+        "address": "Example Street 6",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879656,
+        "availabilities": [
+          {
+            "available": 2,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-006",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.006,
+          52.006
+        ]
+      },
+      "properties": {
+        "address": "Example Street 7",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879657,
+        "availabilities": [
+          {
+            "available": 0,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-007",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.007,
+          52.007
+        ]
+      },
+      "properties": {
+        "address": "Example Street 8",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879658,
+        "availabilities": [
+          {
+            "available": 1,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-008",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.008,
+          52.008
+        ]
+      },
+      "properties": {
+        "address": "Example Street 9",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879659,
+        "availabilities": [
+          {
+            "available": 2,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-009",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.009,
+          52.009
+        ]
+      },
+      "properties": {
+        "address": "Example Street 10",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879660,
+        "availabilities": [
+          {
+            "available": 0,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-010",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.01,
+          52.01
+        ]
+      },
+      "properties": {
+        "address": "Example Street 11",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879661,
+        "availabilities": [
+          {
+            "available": 1,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-011",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.011,
+          52.011
+        ]
+      },
+      "properties": {
+        "address": "Example Street 12",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879662,
+        "availabilities": [
+          {
+            "available": 2,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-012",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.012,
+          52.012
+        ]
+      },
+      "properties": {
+        "address": "Example Street 13",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879663,
+        "availabilities": [
+          {
+            "available": 0,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-013",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.013,
+          52.013
+        ]
+      },
+      "properties": {
+        "address": "Example Street 14",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879664,
+        "availabilities": [
+          {
+            "available": 1,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-014",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.014,
+          52.014
+        ]
+      },
+      "properties": {
+        "address": "Example Street 15",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879665,
+        "availabilities": [
+          {
+            "available": 2,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-015",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.015,
+          52.015
+        ]
+      },
+      "properties": {
+        "address": "Example Street 16",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879666,
+        "availabilities": [
+          {
+            "available": 0,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-016",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.016,
+          52.016
+        ]
+      },
+      "properties": {
+        "address": "Example Street 17",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879667,
+        "availabilities": [
+          {
+            "available": 1,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-017",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.017,
+          52.017
+        ]
+      },
+      "properties": {
+        "address": "Example Street 18",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879668,
+        "availabilities": [
+          {
+            "available": 2,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-018",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.018,
+          52.018
+        ]
+      },
+      "properties": {
+        "address": "Example Street 19",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879669,
+        "availabilities": [
+          {
+            "available": 0,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-019",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.019,
+          52.019
+        ]
+      },
+      "properties": {
+        "address": "Example Street 20",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879670,
+        "availabilities": [
+          {
+            "available": 1,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-020",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.02,
+          52.02
+        ]
+      },
+      "properties": {
+        "address": "Example Street 21",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879671,
+        "availabilities": [
+          {
+            "available": 2,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-021",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.021,
+          52.021
+        ]
+      },
+      "properties": {
+        "address": "Example Street 22",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879672,
+        "availabilities": [
+          {
+            "available": 0,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NL-LMS-TEST-022",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.022,
+          52.022
+        ]
+      },
+      "properties": {
+        "address": "Example Street 23",
+        "cpo_id": "LMS",
+        "operator_name": "Example operator",
+        "last_updated": 1776879673,
+        "availabilities": [
+          {
+            "available": 1,
+            "total": 2,
+            "connector_format": "SOCKET",
+            "connector_type": "IEC_62196_T2",
+            "power_max": 11040,
+            "power_type": "AC3",
+            "tariff_ids": []
+          }
+        ]
+      }
+    }
+  ]
+}

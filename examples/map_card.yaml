@@ -1,0 +1,18 @@
+type: custom:auto-entities
+card:
+  type: map
+  title: Public charging stations
+  default_zoom: 16
+  auto_fit: true
+  cluster: false
+filter:
+  template: >-
+    {% set ns = namespace(markers=[]) %}
+    {% for entity_id in integration_entities('ndw_charging') %}
+      {% if entity_id.startswith('sensor.') and state_attr(entity_id, 'latitude') is not none and state_attr(entity_id, 'longitude') is not none %}
+        {% set color = '#4CAF50' if is_state(entity_id, 'Available') else '#F44336' if is_state(entity_id, 'Occupied') else '#9E9E9E' %}
+        {% set ns.markers = ns.markers + [{'entity': entity_id, 'label_mode': 'icon', 'color': color}] %}
+      {% endif %}
+    {% endfor %}
+    {{ ns.markers | to_json }}
+show_empty: true

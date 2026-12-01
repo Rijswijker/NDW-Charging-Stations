@@ -1,0 +1,41 @@
+{
+  "title": "NDW Charging Stations",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Search area",
+        "description": "Your Home Assistant home location is prefilled.",
+        "data": {
+          "name": "Name",
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "radius": "Search radius (m)",
+          "interval": "Update interval (s)",
+          "automatic": "Automatically add new stations"
+        }
+      },
+      "stations": {
+        "title": "Select charging stations",
+        "data": {
+          "selected": "Stations to track"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "NDW API unreachable or incomplete response."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "data": {
+          "radius": "Search radius (m)",
+          "interval": "Update interval (s)",
+          "automatic": "Automatically add new stations",
+          "selected": "Stations to track"
+        }
+      }
+    }
+  }
+}

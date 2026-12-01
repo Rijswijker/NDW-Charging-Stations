@@ -1,0 +1,27 @@
+alias: Charging stations - Available notification
+triggers:
+- trigger: state
+  entity_id:
+  - sensor.lutmastraat_101_availability
+  - sensor.henrick_de_keijserplein_5_availability
+  - sensor.willem_passtoorsstraat_139_availability
+  - sensor.van_helt_stocadestraat_35_availability
+  - sensor.ferdinand_bolstraat_333_availability
+  to: Available
+variables:
+  notification: '{{ trigger.entity_id | replace(''sensor.'', ''input_boolean.notify_'') | replace(''_availability'',
+    '''') }}'
+  station_name: '{{ device_attr(trigger.entity_id, ''name'') or trigger.to_state.name }}'
+conditions:
+- condition: template
+  value_template: '{{ is_state(notification, ''on'') }}'
+actions:
+- action: notify.mobile_app_your_phone
+  data:
+    title: Charging station available
+    message: '{{ station_name }} is available again!'
+- action: input_boolean.turn_off
+  target:
+    entity_id: '{{ notification }}'
+mode: queued
+max: 10

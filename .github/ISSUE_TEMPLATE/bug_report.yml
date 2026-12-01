@@ -1,0 +1,24 @@
+name: Bug report
+description: Report an integration problem
+title: '[Bug]: '
+body:
+  - type: input
+    attributes:
+      label: Home Assistant version
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Integration version
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Description and steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Relevant logs
+      description: Remove addresses, coordinates, credentials and other personal data.
+      render: text

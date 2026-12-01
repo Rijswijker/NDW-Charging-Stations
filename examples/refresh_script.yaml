@@ -1,0 +1,7 @@
+alias: Charging stations refresh
+icon: mdi:refresh
+mode: single
+sequence:
+- action: button.press
+  target:
+    entity_id: button.ndw_charging_refresh

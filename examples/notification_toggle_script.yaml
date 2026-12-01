@@ -1,0 +1,19 @@
+alias: Charging station notification toggle
+mode: parallel
+fields:
+  station:
+    required: true
+    selector:
+      entity:
+        domain: sensor
+  notification:
+    required: true
+    selector:
+      entity:
+        domain: input_boolean
+sequence:
+- condition: template
+  value_template: '{{ is_state(notification, ''on'') or is_state(station, ''Occupied'') }}'
+- action: input_boolean.toggle
+  target:
+    entity_id: '{{ notification }}'
