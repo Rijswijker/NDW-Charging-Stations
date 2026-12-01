@@ -24,9 +24,17 @@ The script arms an alert only while a station is occupied and permits cancellati
 
 Install [Mushroom](https://github.com/piitaya/lovelace-mushroom). Copy [charging_display.jinja](charging_display.jinja) into `/config/custom_templates/` and run `homeassistant.reload_custom_templates` in Developer tools → Actions. Set up notifications as above. Paste [dashboard_section.yaml](dashboard_section.yaml) into the YAML editor for a dashboard section. Replace the hub refresh entity IDs with your own if necessary. Green indicates availability, red occupied, accent color armed, gray unknown. Tap the icon to toggle an alert; tap the card for details. Relative time refers to the source timestamp, not necessarily the time at which occupancy changed.
 
+## Mobile dashboard
+
+Create a hub using a GPS device tracker. Install Auto Entities and Mushroom, then paste [nearby_dashboard.yaml](nearby_dashboard.yaml) into a manual dashboard card. The list automatically includes current mobile search results, sorted by straight-line distance. The integration controls the radius and maximum number of results. To limit a card to one mobile hub, add an Auto Entities `device:` filter matching that hub's device name. Use fixed-station notification helpers only for persistent fixed-station entities.
+
 ## Map
 
-Install [Auto Entities](https://github.com/thomasloven/lovelace-auto-entities) and paste [map_card.yaml](map_card.yaml) into a manual dashboard card. It discovers NDW sensors with coordinates and assigns the native plug icon and state-dependent marker colors. Stations without exposed coordinates cannot be plotted. No home zone or example coordinates are included.
+Install [Auto Entities](https://github.com/thomasloven/lovelace-auto-entities) and paste [map_card.yaml](map_card.yaml) into a manual dashboard card. The card finds fixed and mobile station sensors that expose coordinates. Enable colored marker pictures in the hub options to use local green, red and gray artwork where the map supports entity pictures. Otherwise the card uses the native plug icon. Stations without exposed coordinates are not plotted. Existing Card Mod configurations can continue to be used with marker pictures disabled. No personal coordinates or home zone are included.
+
+## Tariffs
+
+Enable tariff enrichment in the hub options. Paste [tariff_card.yaml](tariff_card.yaml) into a manual card and change the illustrative entity ID. Prices are published energy components, not guaranteed final charging prices. A simple session estimate is only shown when the data is current and the tariff can be calculated without assumptions about time or parking fees.
 
 ## CarPlay
 

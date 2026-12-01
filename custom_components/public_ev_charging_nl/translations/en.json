@@ -1,0 +1,82 @@
+{
+  "title": "Public EV Charging NL",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Location source",
+        "description": "Choose a fixed zone, a moving GPS tracker, or fixed coordinates.",
+        "data": {
+          "source_type": "Location type"
+        }
+      },
+      "settings": {
+        "title": "Search settings",
+        "description": "The maximum applies to automatic selection. Tariffs are indicative. Mobile trackers always use dynamic search results.",
+        "data": {
+          "name": "Name",
+          "source_entity": "Location entity",
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "radius": "Search radius (m)",
+          "interval": "Update interval (s)",
+          "automatic": "Automatically select stations",
+          "maximum_stations": "Maximum stations (0 = unlimited)",
+          "tariffs_enabled": "Enable tariff data",
+          "estimate_energy_kwh": "Example charging session (kWh)",
+          "map_pictures": "Enable colored marker pictures"
+        }
+      },
+      "stations": {
+        "title": "Select charging stations",
+        "data": {
+          "selected": "Stations to monitor"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Location or NDW data unavailable. Check the source and search radius."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Location source",
+        "description": "Choose a fixed zone, a moving GPS tracker, or fixed coordinates.",
+        "data": {
+          "source_type": "Location type"
+        }
+      },
+      "settings": {
+        "title": "Search settings",
+        "description": "The maximum applies to automatic selection. Tariffs are indicative. Mobile trackers always use dynamic search results.",
+        "data": {
+          "source_entity": "Location entity",
+          "latitude": "Latitude",
+          "longitude": "Longitude",
+          "radius": "Search radius (m)",
+          "interval": "Update interval (s)",
+          "automatic": "Automatically select stations",
+          "maximum_stations": "Maximum stations (0 = unlimited)",
+          "tariffs_enabled": "Enable tariff data",
+          "estimate_energy_kwh": "Example charging session (kWh)",
+          "map_pictures": "Enable colored marker pictures"
+        }
+      },
+      "stations": {
+        "title": "Select charging stations",
+        "data": {
+          "selected": "Stations to monitor"
+        }
+      }
+    }
+  },
+  "selector": {
+    "source_type": {
+      "options": {
+        "zone": "Zone",
+        "device_tracker": "GPS device tracker",
+        "coordinates": "Fixed coordinates"
+      }
+    }
+  }
+}

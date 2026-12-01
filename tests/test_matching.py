@@ -2,7 +2,7 @@ import importlib.util
 from pathlib import Path
 import unittest
 import json
-spec=importlib.util.spec_from_file_location('matching',Path(__file__).parents[1]/'custom_components/ndw_charging/matching.py')
+spec=importlib.util.spec_from_file_location('matching',Path(__file__).parents[1]/'custom_components/public_ev_charging_nl/matching.py')
 m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 
 def feature(i, address='Example Street 16', xy=(5.001,52.001), operator='LMS', ts=1776879651):

@@ -4,4 +4,4 @@ mode: single
 sequence:
 - action: button.press
   target:
-    entity_id: button.ndw_charging_refresh
+    entity_id: button.public_ev_charging_nl_refresh

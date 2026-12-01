@@ -1,3 +1,5 @@
+# Auto Entities selects the current fixed and dynamic results.
+# Enable colored marker pictures in the hub settings for picture-based markers.
 type: custom:auto-entities
 card:
   type: map
@@ -5,14 +7,21 @@ card:
   default_zoom: 16
   auto_fit: true
   cluster: false
+card_param: entities
 filter:
   template: >-
     {% set ns = namespace(markers=[]) %}
-    {% for entity_id in integration_entities('ndw_charging') %}
-      {% if entity_id.startswith('sensor.') and state_attr(entity_id, 'latitude') is not none and state_attr(entity_id, 'longitude') is not none %}
-        {% set color = '#4CAF50' if is_state(entity_id, 'Available') else '#F44336' if is_state(entity_id, 'Occupied') else '#9E9E9E' %}
-        {% set ns.markers = ns.markers + [{'entity': entity_id, 'label_mode': 'icon', 'color': color}] %}
+    {% for entity in integration_entities('public_ev_charging_nl') %}
+      {% if state_attr(entity, 'tracking_mode') in ['fixed', 'dynamic']
+        and state_attr(entity, 'latitude') is not none
+        and state_attr(entity, 'longitude') is not none %}
+        {% if state_attr(entity, 'entity_picture') %}
+          {% set ns.markers = ns.markers + [{'entity': entity}] %}
+        {% else %}
+          {% set ns.markers = ns.markers + [{'entity': entity, 'label_mode': 'icon'}] %}
+        {% endif %}
       {% endif %}
     {% endfor %}
     {{ ns.markers | to_json }}
 show_empty: true
+unique: true

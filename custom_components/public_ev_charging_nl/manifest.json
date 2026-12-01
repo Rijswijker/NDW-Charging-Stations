@@ -1,0 +1,20 @@
+{
+  "domain": "public_ev_charging_nl",
+  "name": "Public EV Charging NL",
+  "categories": [
+    "energy.ev_charging"
+  ],
+  "codeowners": [
+    "@Rijswijker"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "http"
+  ],
+  "documentation": "https://github.com/Rijswijker/Public-EV-Charging-NL",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/Rijswijker/Public-EV-Charging-NL/issues",
+  "requirements": [],
+  "version": "0.2.0"
+}

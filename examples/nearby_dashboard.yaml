@@ -1,0 +1,41 @@
+# Optional Auto Entities + Mushroom card; automatically follows mobile search results.
+type: custom:auto-entities
+card:
+  type: grid
+  columns: 1
+  square: false
+card_param: cards
+filter:
+  include:
+    - integration: public_ev_charging_nl
+      domain: sensor
+      attributes:
+        tracking_mode: dynamic
+        distance_m: '*'
+      options:
+        type: custom:mushroom-template-card
+        entity: this.entity_id
+        primary: "{{ state_attr(entity, 'address') or state_attr(entity, 'friendly_name') }}"
+        secondary: >-
+          {% set distance = state_attr(entity, 'distance_m') %}
+          {% set price = state_attr(entity, 'min_available_energy_price_incl_vat_eur_kwh') %}
+          {% if is_state(entity, 'Available') %}
+            {{ state_attr(entity, 'available') }}/{{ state_attr(entity, 'total') }} Available
+          {% else %}
+            {{ states(entity) | title }}
+          {% endif %}
+          {% if distance is not none %} · {{ distance }} m{% endif %}
+          {% if price is not none and is_state_attr(entity, 'tariff_status', 'available') %}
+            · €{{ '%.2f' | format(price) }}/kWh
+          {% endif %}
+        icon: mdi:ev-plug-type2
+        color: >-
+          {{ 'green' if is_state(entity, 'Available') else 'red' if is_state(entity, 'Occupied') else 'grey' }}
+        tap_action:
+          action: more-info
+sort:
+  method: attribute
+  attribute: distance_m
+  numeric: true
+unique: true
+show_empty: false

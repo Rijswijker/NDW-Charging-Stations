@@ -1,0 +1,58 @@
+ .github/workflows/tests.yaml                       |   2 [32m+[m
+ CHANGELOG.md                                       |  35 [32m++[m[31m-[m
+ README.md                                          | 159 [32m+++++++++[m[31m---[m
+ custom_components/ndw_charging/__init__.py         |  31 [31m---[m
+ custom_components/ndw_charging/api.py              |  19 [31m--[m
+ custom_components/ndw_charging/brand/icon.png      | Bin [31m7800[m -> [32m0[m bytes
+ custom_components/ndw_charging/brand/icon@2x.png   | Bin [31m19138[m -> [32m0[m bytes
+ custom_components/ndw_charging/brand/logo.png      | Bin [31m32148[m -> [32m0[m bytes
+ custom_components/ndw_charging/brand/logo@2x.png   | Bin [31m95184[m -> [32m0[m bytes
+ custom_components/ndw_charging/button.py           |  15 [31m--[m
+ custom_components/ndw_charging/config_flow.py      |  50 [31m----[m
+ custom_components/ndw_charging/const.py            |   2 [31m-[m
+ custom_components/ndw_charging/coordinator.py      |  37 [31m---[m
+ custom_components/ndw_charging/device.py           |  29 [31m---[m
+ custom_components/ndw_charging/manifest.json       |  13 [31m-[m
+ custom_components/ndw_charging/matching.py         |  89 [31m-------[m
+ custom_components/ndw_charging/sensor.py           |  63 [31m-----[m
+ custom_components/ndw_charging/strings.json        |  41 [31m---[m
+ .../ndw_charging/translations/en.json              |  41 [31m---[m
+ .../public_ev_charging_nl/__init__.py              |  58 [32m+++++[m
+ custom_components/public_ev_charging_nl/api.py     |  51 [32m++++[m
+ .../public_ev_charging_nl/brand/dark_logo.png      | Bin [31m0[m -> [32m37426[m bytes
+ .../public_ev_charging_nl/brand/dark_logo@2x.png   | Bin [31m0[m -> [32m126795[m bytes
+ .../public_ev_charging_nl/brand/icon.png           | Bin [31m0[m -> [32m62260[m bytes
+ .../public_ev_charging_nl/brand/icon@2x.png        | Bin [31m0[m -> [32m238671[m bytes
+ .../public_ev_charging_nl/brand/logo.png           | Bin [31m0[m -> [32m37614[m bytes
+ .../public_ev_charging_nl/brand/logo@2x.png        | Bin [31m0[m -> [32m126951[m bytes
+ custom_components/public_ev_charging_nl/button.py  |  33 [32m+++[m
+ .../public_ev_charging_nl/config_flow.py           | 218 [32m++++++++++++++++[m
+ custom_components/public_ev_charging_nl/const.py   |  11 [32m+[m
+ .../public_ev_charging_nl/coordinator.py           | 140 [32m++++++++++[m
+ custom_components/public_ev_charging_nl/device.py  |  34 [32m+++[m
+ .../public_ev_charging_nl/manifest.json            |  20 [32m++[m
+ .../public_ev_charging_nl/markers/available.png    | Bin [31m0[m -> [32m7024[m bytes
+ .../public_ev_charging_nl/markers/occupied.png     | Bin [31m0[m -> [32m6475[m bytes
+ .../public_ev_charging_nl/markers/unknown.png      | Bin [31m0[m -> [32m6046[m bytes
+ .../public_ev_charging_nl/matching.py              | 266 [32m+++++++++++++++++++[m
+ .../public_ev_charging_nl/profiles.py              | 134 [32m++++++++++[m
+ custom_components/public_ev_charging_nl/sensor.py  | 288 [32m+++++++++++++++++++++[m
+ .../public_ev_charging_nl/strings.json             |  82 [32m++++++[m
+ .../public_ev_charging_nl/tariff_model.py          | 233 [32m+++++++++++++++++[m
+ custom_components/public_ev_charging_nl/tariffs.py |  88 [32m+++++++[m
+ .../public_ev_charging_nl/translations/en.json     |  82 [32m++++++[m
+ .../public_ev_charging_nl/translations/nl.json     |  82 [32m++++++[m
+ examples/README.md                                 |  10 [32m+[m[31m-[m
+ examples/dashboard_section.yaml                    |   6 [32m+[m[31m-[m
+ examples/map_card.yaml                             |  17 [32m+[m[31m-[m
+ examples/nearby_dashboard.yaml                     |  41 [32m+++[m
+ examples/refresh_script.yaml                       |   2 [32m+[m[31m-[m
+ examples/tariff_card.yaml                          |  26 [32m++[m
+ hacs.json                                          |   2 [32m+[m[31m-[m
+ pyproject.toml                                     |   6 [32m+[m
+ tests/test_devices.py                              |  10 [32m+[m[31m-[m
+ tests/test_matching.py                             |   2 [32m+[m[31m-[m
+ tests/test_names.py                                |   7 [32m+[m[31m-[m
+ tests/test_profiles.py                             | 127 [32m+++++++++[m
+ tests/test_tariffs.py                              | 117 [32m+++++++++[m
+ 57 files changed, 2330 insertions(+), 489 deletions(-)

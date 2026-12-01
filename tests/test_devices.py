@@ -6,7 +6,7 @@ from types import ModuleType, SimpleNamespace
 import unittest
 from unittest.mock import patch
 
-ROOT = Path(__file__).parents[1] / 'custom_components/ndw_charging'
+ROOT = Path(__file__).parents[1] / 'custom_components/public_ev_charging_nl'
 
 
 def load_device(modern):
@@ -28,12 +28,12 @@ def load_device(modern):
 
 class DeviceTests(unittest.TestCase):
     def setUp(self):
-        self.entry = SimpleNamespace(entry_id='entry1', title='NDW Charging')
+        self.entry = SimpleNamespace(entry_id='entry1', title='Public EV Charging NL')
         self.record = {'uid': 'permanent-uuid', 'name': 'Example street 1', 'ndw_id': 'old'}
 
     def test_hub_identity(self):
         m = load_device(True)
-        self.assertEqual(m.hub_info(self.entry).identifiers, {('ndw_charging', 'hub_entry1')})
+        self.assertEqual(m.hub_info(self.entry).identifiers, {('public_ev_charging_nl', 'hub_entry1')})
 
     def test_station_identity_survives_operator_change(self):
         m = load_device(True)
@@ -41,10 +41,10 @@ class DeviceTests(unittest.TestCase):
         self.record['ndw_id'] = 'new'
         after = m.station_info(self.entry, self.record, 'registry-hub')
         self.assertEqual(before.identifiers, after.identifiers)
-        self.assertEqual(after.identifiers, {('ndw_charging', 'permanent-uuid')})
+        self.assertEqual(after.identifiers, {('public_ev_charging_nl', 'permanent-uuid')})
         self.assertEqual(after.via_device_id, 'registry-hub')
 
     def test_legacy_hub_reference(self):
         m = load_device(False)
         self.assertEqual(m.station_info(self.entry, self.record, 'registry-hub').via_device,
-                         ('ndw_charging', 'hub_entry1'))
+                         ('public_ev_charging_nl', 'hub_entry1'))

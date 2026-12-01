@@ -1,0 +1,26 @@
+# Replace this illustrative station ID with an entity in your installation.
+type: markdown
+title: Charging prices
+content: |-
+  {% set entity = 'sensor.lutmastraat_101_availability' %}
+  {% set status = state_attr(entity, 'tariff_status') %}
+  {% set energy = state_attr(entity, 'min_energy_price_incl_vat_eur_kwh') %}
+  {% set estimate = state_attr(entity, 'estimated_min_cost_eur') %}
+  {% set kwh = state_attr(entity, 'estimate_energy_kwh') %}
+  **{{ state_attr(entity, 'address') or 'Charging station' }}**
+
+  Availability: {{ states(entity) }}
+
+  {% if status == 'available' %}
+  Energy component: {{ '€%.3f/kWh (incl. VAT)' | format(energy) if energy is not none else 'Not available' }}
+
+  {% if estimate is not none %}
+  Indicative {{ kwh }} kWh session: **{{ '€%.2f' | format(estimate) }}**
+  {% else %}
+  No simple session estimate is available. Additional fees or restrictions may apply.
+  {% endif %}
+  {% else %}
+  Tariff data: {{ status or 'Disabled or unavailable' }}
+  {% endif %}
+
+  Verify the applicable tariff with your charging provider before charging.

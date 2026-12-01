@@ -1,0 +1,82 @@
+{
+  "title": "Public EV Charging NL",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Locatiebron",
+        "description": "Kies een vaste zone, een bewegende GPS-tracker of vaste coördinaten.",
+        "data": {
+          "source_type": "Locatietype"
+        }
+      },
+      "settings": {
+        "title": "Zoekinstellingen",
+        "description": "De limiet geldt voor automatische selectie. Tarieven zijn indicatief. Bewegende GPS-trackers gebruiken dynamische zoekresultaten.",
+        "data": {
+          "name": "Naam",
+          "source_entity": "Locatie-entiteit",
+          "latitude": "Breedtegraad",
+          "longitude": "Lengtegraad",
+          "radius": "Zoekstraal (m)",
+          "interval": "Update-interval (s)",
+          "automatic": "Laadpalen automatisch selecteren",
+          "maximum_stations": "Maximum aantal laadpalen (0 = onbeperkt)",
+          "tariffs_enabled": "Tariefgegevens inschakelen",
+          "estimate_energy_kwh": "Voorbeeldlaadsessie (kWh)",
+          "map_pictures": "Gekleurde markerafbeeldingen inschakelen"
+        }
+      },
+      "stations": {
+        "title": "Laadpalen selecteren",
+        "data": {
+          "selected": "Te volgen laadpalen"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "De locatie of NDW-data is niet beschikbaar. Controleer de locatie en zoekstraal."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Locatiebron",
+        "description": "Kies een vaste zone, een bewegende GPS-tracker of vaste coördinaten.",
+        "data": {
+          "source_type": "Locatietype"
+        }
+      },
+      "settings": {
+        "title": "Zoekinstellingen",
+        "description": "De limiet geldt voor automatische selectie. Tarieven zijn indicatief. Bewegende GPS-trackers gebruiken dynamische zoekresultaten.",
+        "data": {
+          "source_entity": "Locatie-entiteit",
+          "latitude": "Breedtegraad",
+          "longitude": "Lengtegraad",
+          "radius": "Zoekstraal (m)",
+          "interval": "Update-interval (s)",
+          "automatic": "Laadpalen automatisch selecteren",
+          "maximum_stations": "Maximum aantal laadpalen (0 = onbeperkt)",
+          "tariffs_enabled": "Tariefgegevens inschakelen",
+          "estimate_energy_kwh": "Voorbeeldlaadsessie (kWh)",
+          "map_pictures": "Gekleurde markerafbeeldingen inschakelen"
+        }
+      },
+      "stations": {
+        "title": "Laadpalen selecteren",
+        "data": {
+          "selected": "Te volgen laadpalen"
+        }
+      }
+    }
+  },
+  "selector": {
+    "source_type": {
+      "options": {
+        "zone": "Zone",
+        "device_tracker": "GPS-apparaattracker",
+        "coordinates": "Vaste coördinaten"
+      }
+    }
+  }
+}

@@ -113,7 +113,7 @@ cards:
     grid_columns: 4
     grid_rows: 1
 - type: tile
-  entity: sensor.ndw_charging_last_successful_refresh
+  entity: sensor.public_ev_charging_nl_last_successful_refresh
   name: Last refresh
   icon: mdi:refresh
   color: primary
@@ -121,12 +121,12 @@ cards:
     action: perform-action
     perform_action: button.press
     target:
-      entity_id: button.ndw_charging_refresh
+      entity_id: button.public_ev_charging_nl_refresh
   icon_tap_action:
     action: perform-action
     perform_action: button.press
     target:
-      entity_id: button.ndw_charging_refresh
+      entity_id: button.public_ev_charging_nl_refresh
   layout_options:
     grid_columns: 4
     grid_rows: 1

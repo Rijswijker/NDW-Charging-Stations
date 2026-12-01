@@ -6,7 +6,7 @@ from types import ModuleType, SimpleNamespace
 import unittest
 from unittest.mock import patch
 
-ROOT = Path(__file__).parents[1] / 'custom_components/ndw_charging'
+ROOT = Path(__file__).parents[1] / 'custom_components/public_ev_charging_nl'
 
 
 class NamingTests(unittest.TestCase):
@@ -28,7 +28,10 @@ class NamingTests(unittest.TestCase):
         helpers.entity_registry = SimpleNamespace()
         registry = ModuleType('homeassistant.helpers.device_registry')
         registry.DeviceInfo = dict
+        const = ModuleType('homeassistant.const')
+        const.EntityCategory = SimpleNamespace(DIAGNOSTIC='diagnostic')
         modules = {'_ndw_name_test': package,
+                   'homeassistant.const': const,
                    'homeassistant.components.sensor': sensor,
                    'homeassistant.components.button': button,
                    'homeassistant.helpers.update_coordinator': coordinator,
@@ -37,7 +40,7 @@ class NamingTests(unittest.TestCase):
         with patch.dict(sys.modules, modules):
             s = importlib.import_module('_ndw_name_test.sensor')
             b = importlib.import_module('_ndw_name_test.button')
-            entry = SimpleNamespace(entry_id='entry1', title='NDW Charging')
+            entry = SimpleNamespace(entry_id='entry1', title='Public EV Charging NL')
             c = SimpleNamespace(entry=entry, hub_device_id='hub', records={
                 'station1': {'uid': 'station1', 'name': 'Example street 1'}},
                 last_refresh='successful polling time')
